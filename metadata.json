@@ -1,0 +1,5 @@
+{
+  "name": "Project Submission Portal",
+  "description": "A full-stack application to submit and manage project details with a React frontend and Express/PostgreSQL backend.",
+  "requestFramePermissions": []
+}
